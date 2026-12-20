@@ -1,6 +1,6 @@
 # 식품안전기사 필기 문제집
 
-식품안전기사 필기 80문항 · 보기별 해설 · 이론 해설집을 오프라인에서도 풀 수 있게 만든 앱입니다.
+식품안전기사 필기 80문항 · 보기별 해설 · 이론 해설집 · 용어사전(어려운 용어 쉬운 풀이)을 오프라인에서도 풀 수 있게 만든 앱입니다.
 
 - **PWA (GitHub Pages)**: https://tyu262-bit.github.io/food-safety-quiz/
 - **미서명 IPA (AltStore / Sideloadly용)**: https://github.com/tyu262-bit/food-safety-quiz/releases/latest/download/FoodSafetyQuiz.ipa
@@ -9,7 +9,7 @@
 
 | 경로 | 설명 |
 | --- | --- |
-| `web/` | GitHub Pages로 배포되는 PWA (`index.html`, `manifest.json`, `sw.js`, 도해 이미지, 아이콘) |
+| `web/` | GitHub Pages로 배포되는 PWA (`index.html`, `manifest.json`, `sw.js`, 도해 이미지, 아이콘) — 해설·이론 본문의 어려운 용어는 점선 밑줄을 누르면 쉬운 뜻 팝업이 열리고, 홈·이론 상단의 `📖 용어사전`에서 검색·과목 필터로 찾을 수 있습니다 |
 | `ios/` | SwiftUI + WKWebView 네이티브 래퍼 (XcodeGen `project.yml`, `Sources/`, `Assets.xcassets`) |
 | `.github/workflows/pages.yml` | `web/` → GitHub Pages 자동 배포 |
 | `.github/workflows/build-ipa.yml` | `macos-latest`에서 미서명 `FoodSafetyQuiz.ipa` 빌드 → Actions Artifact + `latest` Release 업로드 |
