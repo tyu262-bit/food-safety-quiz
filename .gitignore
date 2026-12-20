@@ -1,0 +1,12 @@
+# macOS
+.DS_Store
+
+# XcodeGen / Xcode build outputs (생성물 — 워크플로우가 매번 새로 만듦)
+ios/web/
+ios/FoodSafetyQuiz.xcodeproj/
+ios/Info.plist
+ios/build/
+ios/Payload/
+ios/FoodSafetyQuiz.ipa
+*.xcuserstate
+DerivedData/
