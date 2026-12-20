@@ -2,7 +2,7 @@
  * 전략: precache 후 cache-first(stale-while-revalidate) + network fallback.
  * 버전을 올리면 새 캐시로 교체됩니다.
  */
-const CACHE_NAME = 'fsq-pwa-v3';
+const CACHE_NAME = 'fsq-pwa-v4';
 
 const PRECACHE = [
   './',
